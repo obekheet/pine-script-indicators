@@ -46,6 +46,8 @@ These are measuring tools. A count on one chart is one sample, and history loade
 
 Plain-language teardowns of popular TradingView indicators, read from their source code, plus a free repaint checker: [taughttotrade.com](https://taughttotrade.com)
 
+If your own script compiles but behaves differently live, or changes after a reload, the [Pine Script Audit](https://taughttotrade.com/audit) reads it line by line and gives the chart test for each finding (paid, from $49; an AI model does the reading). Free first: the [repaint checker](https://taughttotrade.com/repaint-checker).
+
 ## Licence
 
 [Mozilla Public License 2.0](LICENSE).
