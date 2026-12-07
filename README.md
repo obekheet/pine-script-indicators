@@ -2,6 +2,8 @@
 
 Pine Script v6 source for every indicator Taught to Trade has published on TradingView. All of them are already open source there. This repo keeps the code in one place you can read, diff and fork.
 
+> **Your own Pine script won't compile, or needs moving to v6?** It can be fixed or converted for you, from $20 on Fiverr: [details and limits](https://taughttotrade.com/fiverr-fix). Code you wrote or may share only; a fix makes the script compile and run as written, it does not make it profitable.
+
 What they have in common:
 
 - **No buy or sell signals.** Markers are neutral. Alerts use `alertcondition()`, so you decide whether to create one and what it means.
