@@ -10,6 +10,8 @@ What they have in common:
 - **They count instead of asserting.** Where a popular indicator says "trust this", these show how often it held on your own chart: flips that were undone, levels price came back to, how many trades a result rests on.
 - **Each one says where it fails.** The same section is in every TradingView description.
 
+> **Writing Pine with ChatGPT, Claude or Copilot?** [PINE_V6_RULES_FOR_AI.md](PINE_V6_RULES_FOR_AI.md) is a free rules block to paste into your assistant: v6 only, no invented functions, no look-ahead, plus what no rules file can catch.
+
 ## The scripts
 
 | Script | What it shows | TradingView | Explained |
