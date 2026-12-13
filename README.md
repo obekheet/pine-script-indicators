@@ -12,6 +12,8 @@ What they have in common:
 
 > **Pine Editor showing an error?** [PINE_ERRORS.md](PINE_ERRORS.md) explains the common compile and runtime messages ("end of line without line continuation", "undeclared identifier", "cannot use plot in local scope", max_bars_back and more) and the usual fix.
 
+> **Moving a v5 script to v6?** [scripts/v6-migration-traps.pine](scripts/v6-migration-traps.pine) shows three changes that break or quietly change old code (lazy and/or, bools that can no longer be na, the removed `when=`), counted on your own chart. Where it fails: three changes only, not the whole migration.
+
 > **Writing Pine with ChatGPT, Claude or Copilot?** [PINE_V6_RULES_FOR_AI.md](PINE_V6_RULES_FOR_AI.md) is a free rules block to paste into your assistant: v6 only, no invented functions, no look-ahead, plus what no rules file can catch.
 
 ## The scripts

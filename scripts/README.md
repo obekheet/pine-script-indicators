@@ -6,6 +6,7 @@ Pine Script v6 source, one file per indicator. Each is open source on TradingVie
 
 | File | Indicator |
 |---|---|
+| [v6-migration-traps.pine](v6-migration-traps.pine) | v6 Migration Traps: and/or short-circuit, bool can't be na, `when=` removed |
 | [parameter-fragility.pine](parameter-fragility.pine) | Parameter Fragility |
 | [market-structure-map.pine](market-structure-map.pine) | Market Structure Map |
 | [range-filter-audit.pine](range-filter-audit.pine) | Range Filter Audit |
