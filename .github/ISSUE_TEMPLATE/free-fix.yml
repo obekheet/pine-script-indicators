@@ -1,0 +1,37 @@
+name: Free Pine Script fix (3 places, for a public review)
+description: Your Pine Script won't compile. The first 3 accepted scripts get a working v6 version free, in return for an honest one-line review on this issue.
+title: "Free fix: <what the script does>"
+labels: ["free-fix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **How this works.** Paste your script below (it becomes public on this issue, so only post code you wrote or may share). An AI model (Claude) drafts the fix; the result is compiled in TradingView's Pine Editor and loaded on a chart before it is posted. The fixed file is committed to the `fixes/` folder of this repo, linked from your issue, usually within 48 hours.
+
+        **What you give back.** One honest line on this issue once you have tried it: did it compile and run, yes or no. Good or bad, it stays up.
+
+        **Limits.** First 3 accepted scripts, up to 300 lines each, until 2026-12-31. No protected, invite-only or closed-source code. A fix makes a script compile and run as written: it does not check repainting or backtest bias, and it says nothing about whether to trade it. Nothing here is financial advice.
+  - type: textarea
+    id: code
+    attributes:
+      label: Your Pine Script source
+      description: The whole script, or a link to a public or secret gist.
+      render: pine
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: The error, or what goes wrong
+      description: Copy the red text from the Pine Editor, or describe what happens on the chart.
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Before you post
+      options:
+        - label: I wrote this code or I am allowed to share it publicly.
+          required: true
+        - label: I will leave one honest line on this issue after I try the fix (did it compile and run).
+          required: true

@@ -2,7 +2,7 @@
 
 The compile and runtime messages people hit most in TradingView's Pine Editor, in plain words, with the usual fix. Written for Pine v5 and v6. Free; copy what helps.
 
-> **Still stuck after this?** A person can fix it or move it to v6 for you, from $20 on Fiverr: [details and limits](https://taughttotrade.com/fiverr-fix-github-errors). Code you wrote or may share only.
+> **Still stuck after this?** The first 3 accepted scripts are fixed free for one honest line of review: [open a free-fix issue](https://github.com/obekheet/pine-script-indicators/issues/new?template=free-fix.yml) (until Dec 31; the code becomes public on the issue). Otherwise it can be fixed or moved to v6 for you from $20 on Fiverr: [details and limits](https://taughttotrade.com/fiverr-fix-github-errors). Code you wrote or may share only; an AI model drafts each fix and it is compiled before delivery.
 
 ## First, three things that solve most of it
 
