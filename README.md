@@ -2,7 +2,7 @@
 
 Pine Script v6 source for every indicator Taught to Trade has published on TradingView. All of them are already open source there. This repo keeps the code in one place you can read, diff and fork.
 
-> **Your own Pine script won't compile?** The first 3 accepted scripts get a working v6 version free, in return for one honest line of review: [open a free-fix issue](https://github.com/obekheet/pine-script-indicators/issues/new?template=free-fix.yml) (until Dec 31; code you wrote or may share; the code becomes public on the issue). After that, it can be fixed or converted for you from $20 on Fiverr: [details and limits](https://taughttotrade.com/fiverr-fix). A fix makes the script compile and run as written; it does not make it profitable.
+> **Your own Pine script won't compile?** The first 3 accepted scripts get a working v6 version free, in return for one honest line of review: [open a free-fix issue](https://github.com/obekheet/pine-script-indicators/issues/new?template=free-fix.yml) (until Dec 31; code you wrote or may share; the code becomes public on the issue). A fix makes the script compile and run as written; it does not make it profitable.
 
 What they have in common:
 

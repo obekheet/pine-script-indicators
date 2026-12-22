@@ -2,8 +2,6 @@
 
 Pine Script v6 source, one file per indicator. Each is open source on TradingView too; the [repo README](../README.md) has what each one shows and where it fails.
 
-> **Your own Pine script throws errors, or won't compile after a ChatGPT or v5 edit?** It can be fixed for you, from $20 on Fiverr: [details and limits](https://taughttotrade.com/fiverr-fix). Code you wrote or may share only; a fix makes the script compile and run as written, it does not make it profitable.
-
 | File | Indicator |
 |---|---|
 | [v6-migration-traps.pine](v6-migration-traps.pine) | v6 Migration Traps: and/or short-circuit, bool can't be na, `when=` removed |
@@ -23,3 +21,5 @@ Pine Script v6 source, one file per indicator. Each is open source on TradingVie
 | [configurable-stochastics.pine](configurable-stochastics.pine) | Configurable Stochastics |
 
 Educational only. Nothing here is a trade recommendation; no script promises a result.
+
+**Your own Pine script throws errors, or won't compile after a ChatGPT or v5 edit?** It can be fixed for you, from $20 on Fiverr: [details and limits](https://taughttotrade.com/fiverr-fix). Code you wrote or may share only; a fix makes the script compile and run as written, it does not make it profitable.
