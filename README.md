@@ -35,6 +35,10 @@ What they have in common:
 | Volatility Scanner (ATR%) | Ranks a watchlist by daily range as a percent of price. | [script](https://www.tradingview.com/script/oSkPJDdQ-Taught-to-Trade-Volatility-Scanner-ATR/) | |
 | Configurable Stochastics | A stochastic with selectable SMA, EMA, WMA or HMA smoothing. | [script](https://www.tradingview.com/script/EikJr97k-Taught-to-Trade-Configurable-Stochastics/) | |
 
+## Tools for script sellers
+
+- [`tools/tradingview-access-bridge`](tools/tradingview-access-bridge/): a Cloudflare Worker that grants and removes access to your public invite-only scripts from Gumroad pings, through TradingView's official Access API. Offline tests only so far; read its "Where it fails".
+
 ## Using one
 
 Either open the TradingView link and add it to your chart, or paste the `.pine` file into the Pine Editor, save it, and press "Add to chart". Each file here is the source of the live TradingView publication.
